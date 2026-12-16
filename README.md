@@ -8,8 +8,6 @@ You just finished a sentence. Why reach for the mouse just to press one button?
 
 Windows 10 / 11, 64-bit. Tap Caps Lock for control mode, F for labels and Q to exit. Press F1 in control mode for more keys.
 
-All features are available for 7 days from first launch. No account needed. Basic mouse control, scrolling, F labels and local window switching remain free.
-
 ## Demos
 
 ### Type what you see
@@ -113,16 +111,3 @@ Press Caps Lock + S to choose Google, Baidu or another destination. You can also
 ### One keyboard and mouse, two computers
 
 Link two computers on your local network. Move across the screen edge, or press Caps Lock + F, type a label on the other computer and press G to click. Text, images and files can be pasted on the other computer when clipboard sync is on.
-
-## Free and Pro
-
-Pro is a one-time purchase. Each license binds permanently to one computer and is verified locally after activation. If your work PC is offline, get a code on another device and import it there.
-
-| | Free | Pro |
-| --- | --- | --- |
-| Move, click and scroll | Always available | Included |
-| Four layers of hints and local window switching | Always available | Included |
-| Voice navigation and offline dictation | Trial | Included |
-| Text picking, image copying and Vim editing | Trial | Included |
-| Screenshot markup, scrolling capture and quick fill | Trial | Included |
-| Window management, cross-PC clicks and clipboard sync | Trial | Included |
