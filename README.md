@@ -1,126 +1,128 @@
+[**English**](README.md) · [中文](README.zh.md)
+
 # TypeClick
 
 TypeClick keeps clicks, scrolling, window switching, and voice on your left hand. Type a short on-screen label—only W, E, R, A, S, D, Z, X, C, and V—or speak the target, and the pointer goes there.
 
-Windows 10 / 11，64 位。轻按 Caps Lock 进入操作模式，按 Q 回到打字，按 F1 查看本机快捷键。
+You just finished a sentence. Why reach for the mouse just to press one button?
 
-敲完一句话，下一步往往只是点一个按钮。TypeClick 把移动、点击、切窗、滚动和语音都排在左手，屏幕上的标签也只用 W、E、R、A、S、D、Z、X、C、V。
+Windows 10 / 11, 64-bit. Tap Caps Lock for control mode, F for labels and Q to exit. Press F1 in control mode for more keys.
 
-首次运行可试用全部功能 7 天，无需注册。试用结束后，移动、点击、滚动、四层标签和本机切窗仍可免费使用。
+All features are available for 7 days from first launch. No account needed. Basic mouse control, scrolling, F labels and local window switching remain free.
 
-## 功能演示
+## Demos
 
-### 看见哪里，就点哪里
+### Type what you see
 
-标签点击 · `Caps Lock` + `F`
+Click · `Caps Lock` + `F`
 
-按下 Caps Lock 和 F，屏幕上的控件就有了字母标签。敲出目标字母，光标立刻就位。按 G 点击按钮，选中输入框则可以直接打字。
+Press Caps Lock + F to label on-screen controls. Type a label to move the pointer there. Press G to click a button, or start typing right away in a selected text field.
 
-![看见哪里，就点哪里](demos/hints.gif)
+![Type what you see](demos/hints.gif)
 
-### 读出数字，光标就到
+### Say a number to jump
 
-语音跳转 · `Caps Lock`，按住 `R`
+Voice · `Caps Lock`, then hold `R`
 
-轻按 Caps Lock 进入操作模式，再按住 R。看到文件夹旁的「23」？念出数字再松开，TypeClick 就会把光标移过去。
+Tap Caps Lock, then hold R. See “23” next to a folder? Say the number and release R to move your pointer there.
 
-![读出数字，光标就到](demos/numbers.gif)
+![Say a number to jump](demos/numbers.gif)
 
-### 按住说话，松开成文
+### Hold to speak, release to type
 
-离线听写 · 按住右 `Alt`
+Dictation · Hold Right `Alt`
 
-在光标所在的输入框里，按住右 Alt 说话，松开就能看到文字。中文、英文、日语可以混着说，语音识别在电脑本地完成。
+Hold Right Alt in a text field and speak. Release it to insert the words. Mix Chinese, English and Japanese, with voice recognition running locally.
 
-![按住说话，松开成文](demos/dictate.gif)
+![Hold to speak, release to type](demos/dictate.gif)
 
-### 给输入框加上 Vim
+### Bring Vim to a text field
 
-Vim 编辑 · `Caps Lock` + `I`
+Vim · `Caps Lock` + `I`
 
-在已有文字的输入框里按 Caps Lock + I，调出内置 Vim 编辑器。移动、删除、改写，最后用 :wq 写回原处。无需来回复制长段文字。
+Press Caps Lock + I in a populated field. Move, delete and rewrite in the built-in Vim editor. Use :wq to put the changes back without copying everything by hand.
 
-![给输入框加上 Vim](demos/vim.gif)
+![Bring Vim to a text field](demos/vim.gif)
 
-### 复制那些选不中的字
+### Copy unselectable text
 
-图文复制 · `Caps Lock` + `Y`
+Copy · `Caps Lock` + `Y`
 
-按 Caps Lock + Y 打开复制菜单。挑出屏幕上的几个词，或框出一块画面复制为图片，再粘贴到你正在写的文档里。
+Open the copy menu with Caps Lock + Y. Pick words on the screen or copy a region as an image, then paste it into your document.
 
-![复制那些选不中的字](demos/copy.gif)
+![Copy unselectable text](demos/copy.gif)
 
-### 连空白处也能定位
+### Reach the gaps, too
 
-四层识别 · `Caps Lock` + `F`，再按 `F`
+Layers · `Caps Lock` + `F`, then `F` again
 
-按钮没有标签？继续按 F，在系统控件、画面、边缘与空白四层之间切换。即使软件没有提供标准控件，也能按画面来找目标。
+No label on a button? Press F again to cycle through system controls, visual targets, edges and empty spaces. Locate elements even when an app uses custom controls.
 
-![连空白处也能定位](demos/layers.gif)
+![Reach the gaps, too](demos/layers.gif)
 
-### 从窗口列表一步跳转
+### Go straight to a window
 
-窗口切换 · `Caps Lock` + `W`
+Windows · `Caps Lock` + `W`
 
-按 Caps Lock + W 展开窗口列表。认出想去的文档或浏览器，敲下它旁边的字母，直接切过去，不必反复按 Alt + Tab。
+Press Caps Lock + W to list windows. Find your document or browser and type the letter beside it instead of cycling through with Alt + Tab.
 
-![从窗口列表一步跳转](demos/windows.gif)
+![Go straight to a window](demos/windows.gif)
 
-### 换个应用，同一个键
+### One key, different apps
 
-应用菜单 · `Caps Lock` + `A`
+Actions · `Caps Lock` + `A`
 
-按 Caps Lock + A，菜单跟着当前应用变。在 Chrome 里切换标签页，在 Cursor 里查找文字，常用命令就在眼前。
+Caps Lock + A opens actions for the app in front. Switch tabs in Chrome or find text in Cursor without memorizing separate shortcuts.
 
-![换个应用，同一个键](demos/actions.gif)
+![One key, different apps](demos/actions.gif)
 
-### 从任何窗口发起搜索
+### Search from any window
 
-快捷搜索 · `Caps Lock` + `S`
+Search · `Caps Lock` + `S`
 
-按 Caps Lock + S 调出搜索菜单，选择 Google、百度或其他入口。也可以先从屏幕上取词，再把这段文字送去搜索。
+Press Caps Lock + S to choose Google, Baidu or another destination. You can also pick text on screen and send it directly to search.
 
-![从任何窗口发起搜索](demos/search.gif)
+![Search from any window](demos/search.gif)
 
-## 更多功能
+## More
 
-### 左手操作鼠标
+### Move the pointer
 
-- **移动、点击和拖动。** 进入操作模式后，H 向左、J 向下、K 向上、L 向右。G 左击，T 右击。按住 G 再移动，松开就完成拖动。
-- **滚动页面。** 按住 E 向上滚、D 向下滚。Shift + U 向左，Shift + O 向右。
-- **本机多屏。** Caps Lock + C，每块显示器出现一个字母，敲对应字母跳过去。
+- **Move, click and drag.** In control mode, H moves left, J down, K up and L right. Press G for a left click or T for a right click. Hold G while moving and release to drop.
+- **Scrolling.** Hold E to scroll up or D to scroll down. Shift + U scrolls left and Shift + O scrolls right.
+- **Local displays.** Caps Lock + C. Each display shows a large letter. Type that letter to move there.
 
-### 定位
+### Targets
 
-- **跳到文字。** Caps Lock + U。英文直接输入字母；中文可以用全拼或拼音首字母，例如「测试」输入 `ceshi` 或 `cs`。
-- **网格与放大。** Shift + R 把当前屏幕分成格子，连续选三次定位。按住 M 或 Z 放大光标附近，再按 G 点击。
+- **Jump to text.** Caps Lock + U. Type an English word, or pinyin or initials for Chinese, such as `ceshi` or `cs` for 测试.
+- **Grid and zoom.** Shift + R draws a grid on the current screen. Three choices place the pointer. Hold M or Z to magnify around it, then click with G.
 
-### 窗口、语音和输入
+### Windows, voice and writing
 
-- **窗口摆放。** 在窗口列表里把窗口贴到左半屏或右半屏，移到另一块显示器，或最小化、还原、最大化、关闭。
-- **语音修正。** 听写刚写入时连按两次右 Alt，只重说刚才认错的几个词。
-- **常用输入。** Caps Lock + B。一条记录可以分成多行，填写时每次换行会切到下一个字段。
+- **Arrange windows.** In the window list, snap a window to the left or right half, move it to another monitor, or minimize, restore, maximize and close it.
+- **Voice corrections.** As soon as dictated text appears, double-tap Right Alt and repeat only the words that were wrong.
+- **Quick fill.** Caps Lock + B. One saved entry can fill several fields. Each line break sends Tab and moves to the next field.
 
-### 复制、截图与识字
+### Copy and capture
 
-- **精准截图。** Caps Lock + Y，再按 I。按标签选窗口或区域，用两个角框住表格，Space 复制，O 存成 PNG。
-- **截图标注。** 选好范围后再按 I，可以画箭头、矩形、圆、椭圆、直线和文字。
-- **滚动长图。** Caps Lock + Y，再按 L。框住会滚动的正文，边滚动边拼接。
-- **图片取字。** Caps Lock + Y，再按 O。用 Windows 本机文字识别，从截图或远程桌面里抽出文字。
+- **Precise capture.** Caps Lock + Y, then I. Select a window or a region, adjust the two corners, press Space to copy, or O to save a PNG.
+- **Markup.** With the area selected, press I again to add arrows, rectangles, circles, ellipses, lines and notes.
+- **Scrolling capture.** Caps Lock + Y, then L. Lock the scrolling pane and TypeClick stitches the image as you scroll.
+- **Image to text.** Caps Lock + Y, then O. Windows OCR runs locally on an image, a paused video or a remote desktop.
 
-### 一套键鼠，两台电脑
+### One keyboard and mouse, two computers
 
-两台电脑在局域网配对后，鼠标移过屏幕边缘就能接着操作。也可以按 Caps Lock + F，敲出另一台电脑上的标签，再按 G 点击。文字、图片和文件可以通过同步剪贴板粘贴到另一台电脑。
+Link two computers on your local network. Move across the screen edge, or press Caps Lock + F, type a label on the other computer and press G to click. Text, images and files can be pasted on the other computer when clipboard sync is on.
 
-## 版本
+## Free and Pro
 
-专业版一次买断，每份许可证永久绑定一台电脑。激活后在本机验证。工作电脑不能上网时，可以在另一台设备领取激活码再导入。
+Pro is a one-time purchase. Each license binds permanently to one computer and is verified locally after activation. If your work PC is offline, get a code on another device and import it there.
 
-| | 普通版 | 专业版 |
+| | Free | Pro |
 | --- | --- | --- |
-| 移动、点击、滚动 | 长期可用 | 包含 |
-| 四层标签、本机切窗 | 长期可用 | 包含 |
-| 语音跳转与离线听写 | 试用 | 包含 |
-| 取词、复制与 Vim 编辑 | 试用 | 包含 |
-| 截图标注、滚动长图与常用输入 | 试用 | 包含 |
-| 窗口管理、局域网跨屏与剪贴板同步 | 试用 | 包含 |
+| Move, click and scroll | Always available | Included |
+| Four layers of hints and local window switching | Always available | Included |
+| Voice navigation and offline dictation | Trial | Included |
+| Text picking, image copying and Vim editing | Trial | Included |
+| Screenshot markup, scrolling capture and quick fill | Trial | Included |
+| Window management, cross-PC clicks and clipboard sync | Trial | Included |
