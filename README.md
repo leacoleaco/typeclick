@@ -2,11 +2,19 @@
 
 # typeclicker
 
+<a href="https://github.com/leacoleaco/typeclicker/releases/download/latest/typeclicker-setup.exe"><img alt="Download the Windows installer" src="download-en.png" width="479" height="72"></a>
+
+[Website](https://typeclicker.com/)
+
+**Windows 10 / 11, 64-bit only.** The installer is about **238 MB**. Installation and use require **administrator permission**, because labels are drawn over other windows.
+
+**7-day full-feature free trial**, starting at first launch. No account. Nothing is charged when it ends, and the app returns to Free. [Compare Free and Pro](https://typeclicker.com/pricing).
+
 Your left hand alone moves the mouse, clicks, jumps to labels, switches windows, and enters voice… almost everything happens without changing hands.
 
 You just finished a sentence. Why reach for the mouse just to press one button?
 
-Windows 10 / 11, 64-bit. Tap Caps Lock for control mode, F for labels and Q to exit. Press F1 in control mode for more keys.
+Tap Caps Lock for control mode, F for labels and Q to exit. Press F1 in control mode for more keys.
 
 ## Demos
 

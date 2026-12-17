@@ -2,11 +2,19 @@
 
 # typeclicker
 
+<a href="https://github.com/leacoleaco/typeclicker/releases/download/latest/typeclicker-setup.exe"><img alt="下载 Windows 安装包" src="download-zh.png" width="359" height="72"></a>
+
+[官网](https://typeclicker.com/)
+
+**仅支持 Windows 10 / 11 64 位。** 安装包约 **238 MB**。安装和运行需要**管理员权限**，因为要在其他窗口上方绘制标签。
+
+**7 天全功能免费试用**，从首次运行起算，无需注册。到期不扣费，自动回到普通版。[普通版与专业版的区别](https://typeclicker.com/pricing)：
+
 敲完一句话，下一步只是点个按钮。为什么要让手从键盘上来回跑？
 
 只需要左手就能操作移动鼠标、点击鼠标、快速跳转标签、切换窗口、语音输入……几乎所有操作都不用换手。
 
-Windows 10 / 11，64 位。轻按 Caps Lock 进入操作模式，按 F 显示标签，按 Q 回到打字。在操作模式下按 F1 查看更多按键。
+轻按 Caps Lock 进入操作模式，按 F 显示标签，按 Q 回到打字。在操作模式下按 F1 查看更多按键。
 
 ## 功能演示
 
