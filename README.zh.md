@@ -1,4 +1,4 @@
-[English](README.md) · [**中文**](README.zh.md)
+[English](README.md) · [**简体中文**](README.zh.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Русский](README.ru.md) · [Français](README.fr.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md) · [Polski](README.pl.md) · [Nederlands](README.nl.md) · [Українська](README.uk.md) · [हिन्दी](README.hi.md) · [ไทย](README.th.md)
 
 # typeclicker
 
