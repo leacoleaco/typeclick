@@ -2,7 +2,7 @@
 
 # TypeClick
 
-TypeClick keeps clicks, scrolling, window switching, and voice on your left hand. Type a short on-screen label—only W, E, R, A, S, D, Z, X, C, and V—or speak the target, and the pointer goes there.
+Your left hand alone moves the mouse, clicks, jumps to labels, switches windows, and enters voice… almost everything happens without changing hands.
 
 You just finished a sentence. Why reach for the mouse just to press one button?
 
@@ -14,7 +14,7 @@ Windows 10 / 11, 64-bit. Tap Caps Lock for control mode, F for labels and Q to e
 
 Click · `Caps Lock` + `F`
 
-Press Caps Lock + F to label on-screen controls. Type a label to move the pointer there. Press G to click a button, or start typing right away in a selected text field.
+Press Caps Lock, then F, and every clickable spot on screen gets a letter label. Type the letters and the pointer jumps there right away. Press G for a left click, or T for a right click.
 
 ![Type what you see](demos/hints.gif)
 
@@ -62,11 +62,11 @@ No label on a button? Press F again to cycle through system controls, visual tar
 
 Windows · `Caps Lock` + `W`
 
-Press Caps Lock + W to list windows. Find your document or browser and type the letter beside it instead of cycling through with Alt + Tab.
+Press Caps Lock, then W, to list windows. Type the letter beside a window to switch to it, without cycling through Alt + Tab.
 
 ![Go straight to a window](demos/windows.gif)
 
-### One key, different apps
+### Set left-hand shortcuts for different apps
 
 Actions · `Caps Lock` + `A`
 
@@ -110,4 +110,4 @@ Press Caps Lock + S to choose Google, Baidu or another destination. You can also
 
 ### One keyboard and mouse, two computers
 
-Link two computers on your local network. Move across the screen edge, or press Caps Lock + F, type a label on the other computer and press G to click. Text, images and files can be pasted on the other computer when clipboard sync is on.
+Pair up to four computers on the local network, and use one keyboard to move the pointer, click, jump quickly, and switch windows. Text, images and files can be pasted on the other computer when clipboard sync is on.
