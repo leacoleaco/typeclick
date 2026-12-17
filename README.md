@@ -1,6 +1,6 @@
 [**English**](README.md) · [中文](README.zh.md)
 
-# TypeClick
+# typeclicker
 
 Your left hand alone moves the mouse, clicks, jumps to labels, switches windows, and enters voice… almost everything happens without changing hands.
 
@@ -105,7 +105,7 @@ Press Caps Lock + S to choose Google, Baidu or another destination. You can also
 
 - **Precise capture.** Caps Lock + Y, then I. Select a window or a region, adjust the two corners, press Space to copy, or O to save a PNG.
 - **Markup.** With the area selected, press I again to add arrows, rectangles, circles, ellipses, lines and notes.
-- **Scrolling capture.** Caps Lock + Y, then L. Lock the scrolling pane and TypeClick stitches the image as you scroll.
+- **Scrolling capture.** Caps Lock + Y, then L. Lock the scrolling pane and typeclicker stitches the image as you scroll.
 - **Image to text.** Caps Lock + Y, then O. Windows OCR runs locally on an image, a paused video or a remote desktop.
 
 ### One keyboard and mouse, two computers

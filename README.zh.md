@@ -1,6 +1,6 @@
 [English](README.md) · [**中文**](README.zh.md)
 
-# TypeClick
+# typeclicker
 
 敲完一句话，下一步只是点个按钮。为什么要让手从键盘上来回跑？
 
@@ -22,7 +22,7 @@ Windows 10 / 11，64 位。轻按 Caps Lock 进入操作模式，按 F 显示标
 
 语音跳转 · `Caps Lock`，按住 `R`
 
-轻按 Caps Lock 进入操作模式，再按住 R。看到文件夹旁的「23」？念出数字再松开，TypeClick 就会把光标移过去。
+轻按 Caps Lock 进入操作模式，再按住 R。看到文件夹旁的「23」？念出数字再松开，typeclicker 就会把光标移过去。
 
 ![读出数字，光标就到](demos/numbers.gif)
 
