@@ -6,7 +6,11 @@
 
 [網站](https://typeclicker.com/)
 
-**僅限 Windows 10 / 11、64 位元。** 安裝程式約 **238 MB**。安裝與使用需要**系統管理員權限**，因為標籤會畫在其他視窗上方。
+**僅限 Windows 10 / 11、64 位元。** 安裝程式約 **238 MB**，因為內建了離線語音模型，所以 100% 在本機執行。安裝與使用需要**系統管理員權限**，因為標籤會畫在其他視窗上方。
+
+SHA256：`DB86B99407F1AE9951EA1E1B02B1E216385E831EEB3B37F5EAAF99C588FC3666`
+
+[VirusTotal 檢測](https://www.virustotal.com/gui/file/db86b99407f1ae9951ea1e1b02b1e216385e831eeb3b37f5eaaf99c588fc3666)
 
 **7 天全功能免費試用**，從第一次啟動開始。不必註冊帳號。試用結束不會收費，程式會回到免費版。[比較免費版與專業版](https://typeclicker.com/pricing)。
 

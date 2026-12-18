@@ -6,7 +6,11 @@
 
 [Website](https://typeclicker.com/)
 
-**Alleen Windows 10 / 11, 64 bits.** Het installatieprogramma is ongeveer **238 MB**. Installatie en gebruik vragen **beheerdersrechten**, omdat etiketten over andere vensters worden getekend.
+**Alleen Windows 10 / 11, 64 bits.** Het installatieprogramma is ongeveer **238 MB**, omdat het offline-spraakmodel is ingebouwd en alles 100% op deze computer draait. Installatie en gebruik vragen **beheerdersrechten**, omdat etiketten over andere vensters worden getekend.
+
+SHA256: `DB86B99407F1AE9951EA1E1B02B1E216385E831EEB3B37F5EAAF99C588FC3666`
+
+[VirusTotal-scan](https://www.virustotal.com/gui/file/db86b99407f1ae9951ea1e1b02b1e216385e831eeb3b37f5eaaf99c588fc3666)
 
 **7 dagen gratis proberen met alle functies**, vanaf de eerste start. Geen account. Als de proef afloopt, wordt er niets afgeschreven en keert het programma terug naar Gratis. [Vergelijk Gratis en Pro](https://typeclicker.com/pricing).
 

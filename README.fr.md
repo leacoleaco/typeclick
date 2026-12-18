@@ -6,7 +6,11 @@
 
 [Site web](https://typeclicker.com/)
 
-**Windows 10 / 11, 64 bits seulement.** Le programme d’installation fait environ **238 MB**. L’installation et l’utilisation exigent des **droits d’administrateur**, car les étiquettes sont dessinées par-dessus les autres fenêtres.
+**Windows 10 / 11, 64 bits seulement.** Le programme d’installation fait environ **238 MB**, parce que le modèle vocal hors ligne est intégré : tout s’exécute à 100 % sur cet ordinateur. L’installation et l’utilisation exigent des **droits d’administrateur**, car les étiquettes sont dessinées par-dessus les autres fenêtres.
+
+SHA256 : `DB86B99407F1AE9951EA1E1B02B1E216385E831EEB3B37F5EAAF99C588FC3666`
+
+[analyse VirusTotal](https://www.virustotal.com/gui/file/db86b99407f1ae9951ea1e1b02b1e216385e831eeb3b37f5eaaf99c588fc3666)
 
 **Essai gratuit de 7 jours avec toutes les fonctions**, à partir du premier lancement. Pas de compte. À la fin, rien n’est facturé, et l’application revient à la version gratuite. [Comparer la version gratuite et Pro](https://typeclicker.com/pricing).
 

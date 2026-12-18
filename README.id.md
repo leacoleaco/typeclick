@@ -6,7 +6,11 @@
 
 [Situs web](https://typeclicker.com/)
 
-**Hanya Windows 10 / 11, 64 bit.** Penginstal berukuran sekitar **238 MB**. Pemasangan dan penggunaan memerlukan **izin administrator**, karena penanda digambar di atas jendela lain.
+**Hanya Windows 10 / 11, 64 bit.** Penginstal berukuran sekitar **238 MB** karena model suara luring sudah disertakan, jadi semuanya berjalan 100% di komputer ini. Pemasangan dan penggunaan memerlukan **izin administrator**, karena penanda digambar di atas jendela lain.
+
+SHA256: `DB86B99407F1AE9951EA1E1B02B1E216385E831EEB3B37F5EAAF99C588FC3666`
+
+[pemeriksaan VirusTotal](https://www.virustotal.com/gui/file/db86b99407f1ae9951ea1e1b02b1e216385e831eeb3b37f5eaaf99c588fc3666)
 
 **Uji coba gratis 7 hari dengan semua kemampuan**, mulai dari peluncuran pertama. Tanpa akun. Saat berakhir tidak ada yang ditagih, dan aplikasi kembali ke paket Gratis. [Bandingkan Gratis dan Pro](https://typeclicker.com/pricing).
 

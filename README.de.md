@@ -6,7 +6,11 @@
 
 [Webseite](https://typeclicker.com/)
 
-**Nur Windows 10 / 11, 64-Bit.** Das Installationsprogramm ist etwa **238 MB** groß. Installation und Nutzung brauchen **Administratorrechte**, weil die Beschriftungen über andere Fenster gezeichnet werden.
+**Nur Windows 10 / 11, 64-Bit.** Das Installationsprogramm ist etwa **238 MB** groß, weil das Offline-Sprachmodell enthalten ist und alles zu 100 % auf diesem Computer läuft. Installation und Nutzung brauchen **Administratorrechte**, weil die Beschriftungen über andere Fenster gezeichnet werden.
+
+SHA256: `DB86B99407F1AE9951EA1E1B02B1E216385E831EEB3B37F5EAAF99C588FC3666`
+
+[VirusTotal-Prüfung](https://www.virustotal.com/gui/file/db86b99407f1ae9951ea1e1b02b1e216385e831eeb3b37f5eaaf99c588fc3666)
 
 **Kostenlose Testversion mit allen Funktionen für 7 Tage**, ab dem ersten Start. Kein Konto. Danach wird nichts berechnet, und die App kehrt zur kostenlosen Version zurück. [Kostenlose Version und Pro vergleichen](https://typeclicker.com/pricing).
 

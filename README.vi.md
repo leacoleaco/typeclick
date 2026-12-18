@@ -6,7 +6,11 @@
 
 [Trang web](https://typeclicker.com/)
 
-**Chỉ Windows 10 / 11, 64 bit.** Bộ cài khoảng **238 MB**. Cài đặt và sử dụng cần **quyền quản trị viên**, vì nhãn được vẽ đè lên các cửa sổ khác.
+**Chỉ Windows 10 / 11, 64 bit.** Bộ cài khoảng **238 MB** vì đã kèm mô hình giọng nói ngoại tuyến, nên chạy 100% trên máy này. Cài đặt và sử dụng cần **quyền quản trị viên**, vì nhãn được vẽ đè lên các cửa sổ khác.
+
+SHA256: `DB86B99407F1AE9951EA1E1B02B1E216385E831EEB3B37F5EAAF99C588FC3666`
+
+[kết quả VirusTotal](https://www.virustotal.com/gui/file/db86b99407f1ae9951ea1e1b02b1e216385e831eeb3b37f5eaaf99c588fc3666)
 
 **Dùng thử miễn phí 7 ngày với đầy đủ tính năng**, tính từ lần mở đầu tiên. Không cần tài khoản. Khi hết hạn không bị tính phí, và ứng dụng trở lại bản Miễn phí. [So sánh Miễn phí và Pro](https://typeclicker.com/pricing).
 

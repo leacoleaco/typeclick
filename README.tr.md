@@ -6,7 +6,11 @@
 
 [Web sitesi](https://typeclicker.com/)
 
-**Yalnızca Windows 10 / 11, 64 bit.** Yükleyici yaklaşık **238 MB**. Kurulum ve kullanım **yönetici izni** ister, çünkü etiketler diğer pencerelerin üzerine çizilir.
+**Yalnızca Windows 10 / 11, 64 bit.** Yükleyici yaklaşık **238 MB**, çünkü çevrimdışı ses modeli içindedir ve bu yüzden %100 bu bilgisayarda çalışır. Kurulum ve kullanım **yönetici izni** ister, çünkü etiketler diğer pencerelerin üzerine çizilir.
+
+SHA256: `DB86B99407F1AE9951EA1E1B02B1E216385E831EEB3B37F5EAAF99C588FC3666`
+
+[VirusTotal taraması](https://www.virustotal.com/gui/file/db86b99407f1ae9951ea1e1b02b1e216385e831eeb3b37f5eaaf99c588fc3666)
 
 **7 gün boyunca tüm özelliklerle ücretsiz deneme**, ilk açılışta başlar. Hesap yok. Süre bitince ücret alınmaz ve uygulama Ücretsiz plana döner. [Ücretsiz ve Pro planları karşılaştır](https://typeclicker.com/pricing).
 

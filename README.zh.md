@@ -6,7 +6,11 @@
 
 [官网](https://typeclicker.com/)
 
-**仅支持 Windows 10 / 11 64 位。** 安装包约 **238 MB**。安装和运行需要**管理员权限**，因为要在其他窗口上方绘制标签。
+**仅支持 Windows 10 / 11 64 位。** 安装包约 **238 MB**，因为内置了离线语音模型，所以 100% 在本机运行。安装和运行需要**管理员权限**，因为要在其他窗口上方绘制标签。
+
+SHA256：`DB86B99407F1AE9951EA1E1B02B1E216385E831EEB3B37F5EAAF99C588FC3666`
+
+[VirusTotal 检测](https://www.virustotal.com/gui/file/db86b99407f1ae9951ea1e1b02b1e216385e831eeb3b37f5eaaf99c588fc3666)
 
 **7 天全功能免费试用**，从首次运行起算，无需注册。到期不扣费，自动回到普通版。[普通版与专业版的区别](https://typeclicker.com/pricing)：
 

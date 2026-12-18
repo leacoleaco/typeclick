@@ -6,7 +6,11 @@
 
 [Sitio web](https://typeclicker.com/)
 
-**Solo Windows 10 / 11, 64 bits.** El instalador pesa unos **238 MB**. La instalación y el uso requieren **permiso de administrador**, porque las etiquetas se dibujan encima de otras ventanas.
+**Solo Windows 10 / 11, 64 bits.** El instalador pesa unos **238 MB** porque incluye el modelo de voz sin conexión, así que funciona al 100 % en este equipo. La instalación y el uso requieren **permiso de administrador**, porque las etiquetas se dibujan encima de otras ventanas.
+
+SHA256: `DB86B99407F1AE9951EA1E1B02B1E216385E831EEB3B37F5EAAF99C588FC3666`
+
+[análisis en VirusTotal](https://www.virustotal.com/gui/file/db86b99407f1ae9951ea1e1b02b1e216385e831eeb3b37f5eaaf99c588fc3666)
 
 **Prueba gratuita de 7 días con todas las funciones**, desde el primer inicio. Sin cuenta. Al terminar no se cobra nada y la aplicación vuelve a Gratis. [Comparar Gratis y Pro](https://typeclicker.com/pricing).
 

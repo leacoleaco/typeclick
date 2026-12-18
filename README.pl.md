@@ -6,7 +6,11 @@
 
 [Strona](https://typeclicker.com/)
 
-**Tylko Windows 10 / 11, 64 bity.** Instalator ma około **238 MB**. Instalacja i używanie wymagają **uprawnień administratora**, bo etykiety są rysowane nad innymi oknami.
+**Tylko Windows 10 / 11, 64 bity.** Instalator ma około **238 MB**, bo zawiera model mowy offline, więc działa w 100% na tym komputerze. Instalacja i używanie wymagają **uprawnień administratora**, bo etykiety są rysowane nad innymi oknami.
+
+SHA256: `DB86B99407F1AE9951EA1E1B02B1E216385E831EEB3B37F5EAAF99C588FC3666`
+
+[skan VirusTotal](https://www.virustotal.com/gui/file/db86b99407f1ae9951ea1e1b02b1e216385e831eeb3b37f5eaaf99c588fc3666)
 
 **7 dni bezpłatnej próby z pełnymi funkcjami**, od pierwszego uruchomienia. Bez konta. Po zakończeniu nic nie jest naliczane, a aplikacja wraca do planu bezpłatnego. [Porównaj plan bezpłatny i Pro](https://typeclicker.com/pricing).
 

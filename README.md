@@ -6,7 +6,11 @@
 
 [Website](https://typeclicker.com/)
 
-**Windows 10 / 11, 64-bit only.** The installer is about **238 MB**. Installation and use require **administrator permission**, because labels are drawn over other windows.
+**Windows 10 / 11, 64-bit only.** The installer is about **238 MB** because the offline speech model is built in, so it runs entirely on this computer. Installation and use require **administrator permission**, because labels are drawn over other windows.
+
+SHA256: `DB86B99407F1AE9951EA1E1B02B1E216385E831EEB3B37F5EAAF99C588FC3666`
+
+[VirusTotal scan](https://www.virustotal.com/gui/file/db86b99407f1ae9951ea1e1b02b1e216385e831eeb3b37f5eaaf99c588fc3666)
 
 **7-day full-feature free trial**, starting at first launch. No account. Nothing is charged when it ends, and the app returns to Free. [Compare Free and Pro](https://typeclicker.com/pricing).
 
